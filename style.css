@@ -1,0 +1,222 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: "Montserrat", sans-serif;
+  color: #222;
+  background: #fff;
+}
+
+.report-header {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 24px;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 32px 24px 16px;
+  border-bottom: 1px solid #e5e5e5;
+}
+
+.report-header h1 {
+  font-size: 24px;
+  font-weight: 700;
+  margin: 0 0 8px;
+}
+
+.intro {
+  font-size: 14px;
+  line-height: 1.6;
+  color: #555;
+  margin: 0;
+}
+
+button {
+  font-family: inherit;
+  font-size: 13px;
+  padding: 6px 10px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  background: #fff;
+  cursor: pointer;
+  white-space: nowrap;
+  flex-shrink: 0;
+}
+
+button:hover {
+  background: #f5f5f5;
+}
+
+button:disabled {
+  cursor: default;
+  opacity: 0.6;
+}
+
+main {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 8px 24px 48px;
+}
+
+.chart-section {
+  padding: 28px 0 20px;
+  border-bottom: 1px solid #eee;
+}
+
+.chart-section:last-child {
+  border-bottom: none;
+}
+
+.chart-section h2 {
+  font-size: 18px;
+  font-weight: 600;
+  margin: 0 0 8px;
+}
+
+.chart-wrap {
+  width: 100%;
+  height: 560px;
+}
+
+.chart {
+  width: 100%;
+  height: 100%;
+  display: block;
+}
+
+.caption {
+  font-size: 14px;
+  line-height: 1.6;
+  color: #444;
+  margin: 12px 0 0;
+}
+
+svg text {
+  font-family: "Montserrat", sans-serif;
+}
+
+.axis text {
+  font-size: 11px;
+  fill: #555;
+}
+
+.axis path,
+.axis line {
+  stroke: #bbb;
+}
+
+.grid line {
+  stroke: #eee;
+}
+
+.grid path {
+  display: none;
+}
+
+.axis-label {
+  font-size: 15px;
+  font-weight: 600;
+  fill: #333;
+}
+
+.axis-sublabel {
+  font-size: 11px;
+  font-style: italic;
+  font-weight: 600;
+  fill: #555;
+}
+
+.legend text {
+  font-size: 12px;
+  fill: #333;
+}
+
+.legend-bg {
+  fill: #fff;
+  fill-opacity: 0.9;
+  stroke: #e5e5e5;
+}
+
+.bar-label {
+  font-size: 10px;
+  fill: #666;
+  text-anchor: middle;
+  paint-order: stroke;
+  stroke: #fff;
+  stroke-width: 3px;
+}
+
+.util-box {
+  fill: none;
+  stroke: #000;
+  stroke-width: 1px;
+}
+
+.total-label {
+  font-size: 11px;
+  font-weight: 600;
+  fill: #333;
+}
+
+.callout-label {
+  font-size: 11px;
+  font-style: italic;
+}
+
+.cagr-label {
+  font-size: 12px;
+  font-weight: 600;
+  fill: #444;
+  text-anchor: middle;
+  paint-order: stroke;
+  stroke: #fff;
+  stroke-width: 3px;
+}
+
+.util-label {
+  font-size: 13px;
+  font-weight: 600;
+  text-anchor: middle;
+}
+
+.segment-label {
+  font-size: 11px;
+  font-weight: 600;
+  text-anchor: middle;
+  pointer-events: none;
+}
+
+@media print {
+  @page {
+    size: landscape;
+    margin: 12mm;
+  }
+
+  button {
+    display: none !important;
+  }
+
+  .report-header,
+  main {
+    max-width: none;
+    padding-left: 0;
+    padding-right: 0;
+  }
+
+  .chart-section {
+    break-before: page;
+    break-inside: avoid;
+    border-bottom: none;
+  }
+
+  .chart-section:first-child {
+    break-before: auto;
+  }
+
+  .chart-wrap,
+  .chart {
+    height: auto;
+  }
+}

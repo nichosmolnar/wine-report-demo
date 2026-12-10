@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Winery Sales &amp; Production Analysis</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="report-header">
+    <div class="report-heading">
+      <h1>Winery Sales &amp; Production Analysis</h1>
+      <p class="intro">
+        Selected charts from a sales, channel and production review of a California winery, 2004&ndash;2026.
+        Company and product names have been anonymized.
+      </p>
+    </div>
+    <button id="print-btn" type="button">Print / Save as PDF</button>
+  </header>
+
+  <main>
+    <section class="chart-section" data-chart="sales-overview">
+      <h2>Two Eras of Case Sales and Net Revenue</h2>
+      <div class="chart-wrap"><svg class="chart"></svg></div>
+      <p class="caption">
+        Sales and Revenue have performed differently in two distinct eras. From 2005 to 2017 the business grew on volume: total cases compounded
+        roughly 20% a year while average price per case rose only 1.7% a year. Since 2018 case volume has been
+        essentially flat, and growth has come from price instead, with average revenue per case compounding 3.7% a year.
+      </p>
+    </section>
+
+    <section class="chart-section" data-chart="cases-split">
+      <h2>Two Eras: Revenue Growth Switches from Wholesale to DTC</h2>
+      <div class="chart-wrap"><svg class="chart"></svg></div>
+      <p class="caption">
+        Wholesale case salescarried revenue growth through 2017. Since 2018 wholesale net revenue has been flat to declining,
+        while direct-to-consumer revenue has more than doubled, rising from 21% of net revenue in 2018 to a projected
+        44% in 2026 on a much smaller share of cases.
+      </p>
+    </section>
+
+    <section class="chart-section" data-chart="crush">
+      <h2>Cellar Capacity Utilization</h2>
+      <div class="chart-wrap"><svg class="chart"></svg></div>
+      <p class="caption">
+        The cellar has run at or near full capacity in most years, exceeding 100% in 2017, 2022 and 2023. Since 2023,
+        custom crush for outside clients has made up more than half of the tonnage as in-house volume has declined. 
+        Utilization rate varies (and is low in 2018 and 2021, which are fire years for North California vineyards). Of biggest concern
+        is the dropoff of volume post 2023.
+      </p>
+    </section>
+
+    <section class="chart-section" data-chart="others-stream">
+      <h2>Others SKUs (Wholesale Only)</h2>
+      <div class="chart-wrap"><svg class="chart"></svg></div>
+      <p class="caption">
+        Share of wholesale cases across every SKU other than the flagship wine. Since 2017, the mix has diversified: the largest of
+        these SKUs fell from 79% of the group's cases in 2017 to about a third by 2025, as newer SKUs took share.
+      </p>
+    </section>
+  </main>
+
+  <script src="https://cdn.jsdelivr.net/npm/d3@7"></script>
+  <script src="data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
